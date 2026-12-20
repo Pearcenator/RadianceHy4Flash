@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Archived — Consolidated into [Pearcenator/RadianceTP4-Lab](https://github.com/Pearcenator/RadianceTP4-Lab)**
+>
+> This standalone Hy4-Flash Radiance fork is superseded — `hyv4flash` is now upstream in stock Radiance v2.11.0. Active 4× R9700 TP4 Auto-Router configs (`configs/tp4-hy4-flash-ar.yaml`) now live in **[Pearcenator/RadianceTP4-Lab](https://github.com/Pearcenator/RadianceTP4-Lab)**.
+
 # radiance · Hy4-flash
 
 This is a fork of [radiance](https://codeberg.org/StillDeadcode/radiance), the C++/HIP inference
